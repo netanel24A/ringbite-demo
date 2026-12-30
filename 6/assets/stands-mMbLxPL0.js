@@ -1,1 +1,0 @@
-var e=(e,t)=>{let n=document.querySelector(`#win`);t&&n&&(n.querySelector(`i`).textContent=`WIN`,n.querySelector(`b`).textContent=e,n.classList.remove(`none`),n.classList.add(`on`),n.animate?.([{opacity:0},{opacity:1}],{duration:220,easing:`ease-out`}))};export{e as t};

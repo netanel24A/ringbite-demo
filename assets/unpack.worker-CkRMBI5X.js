@@ -1,1 +1,0 @@
-{let e=self;e.onmessage=t=>{let{n,b:r,h:i,raw:a}=t.data,o=a?{premultiplyAlpha:`none`,colorSpaceConversion:`none`}:{};(async()=>{try{let t=await createImageBitmap(r,o),a=[];if(t.height<=i)a.push(t);else{for(let e=0;e<t.height;e+=i)a.push(await createImageBitmap(t,0,e,t.width,Math.min(i,t.height-e),o));t.close()}e.postMessage({n,r:a},a)}catch{e.postMessage({n,r:null})}})()}}

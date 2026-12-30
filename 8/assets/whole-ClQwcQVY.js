@@ -1,0 +1,1 @@
+async function e(e,t,n){try{return await n(),!0}catch(n){console.error(`entry ${e} broke off`,n);try{t.mend(),t.sweep()}catch(e){console.error(`the floor was not mended`,e)}return!1}}var t=e=>{let t=!0;return()=>{t&&(t=!1,e())}},n=e=>{let t=!0;return(...n)=>{if(t)try{e(...n)}catch(e){t=!1,console.error(`a movement broke off`,e)}}};export{n,e as r,t};
